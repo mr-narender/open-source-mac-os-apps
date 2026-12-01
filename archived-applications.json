@@ -1,0 +1,42 @@
+{
+  "applications" : [
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-11-30",
+      "categories" : [
+        "menubar"
+      ],
+      "icon_url" : "https://jari.lol/rR76J5YsnU.png",
+      "languages" : [
+        "swift",
+        "python",
+        "ruby"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/jariz/Akku",
+      "screenshots" : [
+        "https://jari.lol/8OQmLnyKru.png"
+      ],
+      "short_description" : "The missing macOS bluetooth headset battery indicator app.",
+      "title" : "Akku"
+    },
+    {
+      "archive_reason" : "Repository is archived on GitHub.",
+      "archived_at" : "2026-12-01",
+      "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "objective_c"
+      ],
+      "official_site" : "https://apps.apple.com/app/clear-clipboard-text-format/id1322855232",
+      "repo_url" : "https://github.com/LumingYin/ClipboardClear",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/LumingYin/ClipboardClear/master/screenshot.jpg"
+      ],
+      "short_description" : "Easily clear the format of your clipboard text with Clear Clipboard Text Format.",
+      "title" : "Clear Clipboard Text Format"
+    }
+  ]
+}
