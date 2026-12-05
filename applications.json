@@ -235,6 +235,25 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/bottomless/agent-duel/main/packages/desktop/assets/icon.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://agentduel.com",
+      "repo_url" : "https://github.com/bottomless/agent-duel",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/bottomless/agent-duel/main/docs/images/battle-steps/1-prompt.png",
+        "https://raw.githubusercontent.com/bottomless/agent-duel/main/docs/images/battle-steps/3-compare.png",
+        "https://raw.githubusercontent.com/bottomless/agent-duel/main/docs/images/battle-steps/5-result.png"
+      ],
+      "short_description" : "Runs blind tests of coding models on your own repo. Two hidden models work on the same prompt, you vote before they are named, and the votes build a public leaderboard.",
+      "title" : "Agent Duel"
+    },
+    {
+      "categories" : [
         "development",
         "productivity"
       ],
@@ -663,6 +682,24 @@
       ],
       "short_description" : "AI dictation and note-taking app that types into any app and formats the text for the app you are in, with local Whisper or Parakeet models.",
       "title" : "Amical"
+    },
+    {
+      "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/1orgar/amr/main/SharedAssets/Icons/macOS/icon_256x256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://amraudio.app",
+      "repo_url" : "https://github.com/1orgar/amr",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/1orgar/amr/main/docs/images/screen-desktop-player.png",
+        "https://raw.githubusercontent.com/1orgar/amr/main/docs/images/screen-signal-path.png"
+      ],
+      "short_description" : "Bit-perfect Apple Music server with automatic DAC sample-rate switching, 64-bit DSD256/PCM DSP, room Auto-PEQ, and phone/tablet remote control.",
+      "title" : "AMR"
     },
     {
       "categories" : [
@@ -1683,6 +1720,23 @@
     {
       "categories" : [
         "development",
+        "terminal"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/Makson179/Bello",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/Makson179/Bello/main/bello_pixel_intro.gif"
+      ],
+      "short_description" : "CLI harness that runs a coding agent with optional supervisor, completion reviewer and adversary roles, each configured with its own model, plus optional local trimming of tool output.",
+      "title" : "Bello"
+    },
+    {
+      "categories" : [
+        "development",
         "ai"
       ],
       "icon_url" : "https://raw.githubusercontent.com/lhz56/bento/main/build/icon.png",
@@ -1752,6 +1806,23 @@
       ],
       "short_description" : "Lightweight macOS menu bar monitor for CPU, memory, storage, GPU, and network usage.",
       "title" : "Better Resource Monitor"
+    },
+    {
+      "categories" : [
+        "window-management",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/manuelkuhlin/bettertabmac/a3284c8f27b7b9f505e5d2fe2ba89159af57a12c/Resources/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/manuelkuhlin/bettertabmac",
+      "repo_url" : "https://github.com/manuelkuhlin/bettertabmac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/manuelkuhlin/bettertabmac/a3284c8f27b7b9f505e5d2fe2ba89159af57a12c/docs/screenshot.png"
+      ],
+      "short_description" : "Windows-style Alt+Tab that lists every window and your recently used browser tabs.",
+      "title" : "BetterTabMac"
     },
     {
       "categories" : [
@@ -2094,6 +2165,26 @@
       ],
       "short_description" : "The DOS game emulator that’s fit for your Mac.",
       "title" : "Boxer"
+    },
+    {
+      "app_store_url" : "https://apps.apple.com/app/id6814343506?platform=mac",
+      "categories" : [
+        "extensions",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/stxapps/bracemark-monorepo/2229c7d6/apps/bracemark-web/public/logo512.png",
+      "languages" : [
+        "typescript",
+        "swift"
+      ],
+      "official_site" : "https://bracemark.com",
+      "repo_url" : "https://github.com/stxapps/bracemark-monorepo",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/stxapps/bracemark-monorepo/76e3a9d7/apps/bracemark-site/public/figures/extension-save-720.webp",
+        "https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c/apps/bracemark-web/public/ss-wide-1.png"
+      ],
+      "short_description" : "Safari extension for an end-to-end encrypted bookmark manager: save links into lists and tags, encrypted on your Mac before they sync to the web, iOS, and Android apps.",
+      "title" : "Bracemark"
     },
     {
       "categories" : [
@@ -3825,6 +3916,24 @@
     },
     {
       "categories" : [
+        "ide",
+        "editors",
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/cresohq/cresoedit/main/crates/creso-remote/web/icon-192.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/cresohq/cresoedit",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/cresohq/cresoedit/main/docs/media/workspace.webp"
+      ],
+      "short_description" : "GPU-rendered code editor with Git, a terminal, and built-in chat for Claude Code, Codex, Cursor, and other coding agents.",
+      "title" : "CresoEdit"
+    },
+    {
+      "categories" : [
         "menubar",
         "utilities"
       ],
@@ -3951,6 +4060,25 @@
       ],
       "short_description" : "Multi-platform transparent client-side encryption of your files in the cloud.",
       "title" : "Cryptomator"
+    },
+    {
+      "categories" : [
+        "system",
+        "utilities"
+      ],
+      "icon_url" : "https://cublet.cc/apple-touch-icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://cublet.cc/",
+      "repo_url" : "https://github.com/Undertone0809/Cublet",
+      "screenshots" : [
+        "https://cublet.cc/images/cublet-space.webp",
+        "https://cublet.cc/images/cublet-growth.webp"
+      ],
+      "short_description" : "Open-source macOS disk space analyzer with treemap explorer, scan-to-scan Growth diffs backed by a Rust scanner and local SQLite index, app leftover review, and a local stdio MCP server for coding agents.",
+      "title" : "Cublet"
     },
     {
       "categories" : [
@@ -4107,6 +4235,27 @@
       ],
       "short_description" : "Free PDF editor for macOS with annotations, form filling and signatures.",
       "title" : "DartPDF"
+    },
+    {
+      "categories" : [
+        "ai"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/images/dashai-isotype.svg",
+      "languages" : [
+        "python",
+        "javascript"
+      ],
+      "official_site" : "https://www.dash-ai.com/",
+      "repo_url" : "https://github.com/DashAISoftware/dashAI",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/home.png",
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/dataset_ui.png",
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/notebook_ui.png",
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/model_session_ui.png",
+        "https://raw.githubusercontent.com/DashAISoftware/website/refs/heads/main/public/screenshots/inference_ui.png"
+      ],
+      "short_description" : "Train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code, with local LLM chat, RAG and image generation.",
+      "title" : "dashAI"
     },
     {
       "categories" : [
@@ -5604,23 +5753,6 @@
       ],
       "short_description" : "Create file and folder structures from plain text descriptions.",
       "title" : "File Architect"
-    },
-    {
-      "categories" : [
-        "finder"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/benny-cz/FileCat/main/docs/images/filecat-icon-72.png",
-      "languages" : [
-        "c_sharp"
-      ],
-      "macos_version" : "26.0",
-      "official_site" : "https://github.com/benny-cz/FileCat",
-      "repo_url" : "https://github.com/benny-cz/FileCat",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/benny-cz/FileCat/main/docs/screenshots/macos/ClassicDark.png"
-      ],
-      "short_description" : "Multi-panel file manager with tabs and built-in text, hex, image, PDF, HTML and Markdown viewers.",
-      "title" : "FileCat"
     },
     {
       "categories" : [
@@ -9208,7 +9340,7 @@
       "screenshots" : [
 
       ],
-      "short_description" : "Local-first 2D spatial AI knowledge space with embedded LanceDB vector search, infinite canvas, and on-device Whisper transcription.",
+      "short_description" : "A local-first AI knowledge workspace — connect what you know, create what's next.",
       "title" : "Knovum"
     },
     {
@@ -9279,6 +9411,25 @@
       ],
       "short_description" : "Local-first workspace for notes, docs and files with terminal tabs and a local MCP server. No account required; imports Evernote, Notion, OneNote, Google Docs and Markdown.",
       "title" : "Koru"
+    },
+    {
+      "categories" : [
+        "ai",
+        "productivity",
+        "mail"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/krewbot-organization/LocalMuse/main/apps/Shared/Assets.xcassets/AppIcon.appiconset/mac-512.png",
+      "languages" : [
+        "swift",
+        "typescript"
+      ],
+      "official_site" : "https://www.krewbot.com",
+      "repo_url" : "https://github.com/krewbot-organization/LocalMuse",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/krewbot-organization/LocalMuse/main/docs/brand/banner-light.png"
+      ],
+      "short_description" : "Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files.",
+      "title" : "Krewbot"
     },
     {
       "categories" : [
@@ -9772,6 +9923,23 @@
     },
     {
       "categories" : [
+        "menubar",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hufuman/LidKeeper/main/icon/AppIcon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://dotapps.dev/en/lidkeeper/",
+      "repo_url" : "https://github.com/hufuman/LidKeeper",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menu bar app that keeps your MacBook awake with the lid closed, so AI agents like Claude Code are not paused by sleep, and puts it to sleep before it overheats.",
+      "title" : "LidKeeper"
+    },
+    {
+      "categories" : [
         "screensaver"
       ],
       "icon_url" : "",
@@ -10092,26 +10260,6 @@
       ],
       "short_description" : "Menu bar app that records meetings and calls and transcribes them locally with Whisper and pyannote speaker recognition, with dictation into any app.",
       "title" : "Local Transcriber"
-    },
-    {
-      "categories" : [
-        "ide",
-        "development"
-      ],
-      "icon_url" : "https://raw.githubusercontent.com/localixai/localix-studio/main/apps/desktop-tauri/src-tauri/icons/128x128@2x.png",
-      "languages" : [
-        "typescript",
-        "rust"
-      ],
-      "official_site" : "https://studio.localix.ai",
-      "repo_url" : "https://github.com/localixai/localix-studio",
-      "screenshots" : [
-        "https://raw.githubusercontent.com/localixai/localix-studio/main/assets/workspace-dark.png",
-        "https://raw.githubusercontent.com/localixai/localix-studio/main/assets/editor-dark.png",
-        "https://raw.githubusercontent.com/localixai/localix-studio/main/assets/subagents-dark.png"
-      ],
-      "short_description" : "Agentic development environment: an AI agent and its subagents work with you in an editor, terminals and a browser, on any model, including one run locally.",
-      "title" : "Localix Studio"
     },
     {
       "categories" : [
@@ -11509,6 +11657,24 @@
     },
     {
       "categories" : [
+        "development/other-development"
+      ],
+      "icon_url" : "https://getmead.app/assets/apple-touch-icon.png",
+      "languages" : [
+        "go",
+        "typescript"
+      ],
+      "official_site" : "https://getmead.app/",
+      "repo_url" : "https://github.com/DaKiLloTh/mead",
+      "screenshots" : [
+        "https://getmead.app/assets/screenshots/installed-light.webp",
+        "https://getmead.app/assets/screenshots/updates-light.webp"
+      ],
+      "short_description" : "Native Homebrew GUI for formulae, casks, services and taps, with vulnerability scans, a menu bar update count and App Store updates.",
+      "title" : "mead"
+    },
+    {
+      "categories" : [
         "productivity",
         "editors/text"
       ],
@@ -11588,7 +11754,7 @@
       "official_site" : "https://memstats.chungxon.dev/",
       "repo_url" : "https://github.com/sown-oss/MemStats",
       "screenshots" : [
-        "https://memstats.chungxon.dev/assets/demo.gif"
+
       ],
       "short_description" : "Menu bar memory monitor that splits RAM usage by user account, groups helper processes into apps, and shows memory pressure and swap.",
       "title" : "MemStats"
@@ -14034,6 +14200,26 @@
     },
     {
       "categories" : [
+        "video",
+        "subtitles"
+      ],
+      "icon_url" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/a0/f9/e0a0f9e4-422b-f654-45ab-40200d464eec/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://opencaptions.app",
+      "repo_url" : "https://github.com/leogaudin/opencaptions",
+      "screenshots" : [
+        "https://is1-ssl.mzstatic.com/image/thumb/fkM9wCifCfzC0ROSUvJy2g/1280x800bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/93hMVLKXd01stbtI3DHLwQ/1280x800bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/H_U4qbSSNsuMdEW--27pVg/1280x800bb.png"
+      ],
+      "short_description" : "Animated, word-by-word captions for your videos, transcribed on the Mac with Whisper or Parakeet, with nothing uploaded.",
+      "title" : "OpenCaptions"
+    },
+    {
+      "categories" : [
         "utilities",
         "system"
       ],
@@ -14434,6 +14620,25 @@
       ],
       "short_description" : "On-device voice dictation for macOS with local transcription and optional text cleanup.",
       "title" : "OpenVoiceFlow"
+    },
+    {
+      "categories" : [
+        "finance"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/openwickhq/OpenWick/main/electron/icon.png",
+      "languages" : [
+        "javascript"
+      ],
+      "official_site" : "https://openwick.netlify.app",
+      "repo_url" : "https://github.com/openwickhq/OpenWick",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/openwickhq/OpenWick/main/docs/screenshots/chart.png",
+        "https://raw.githubusercontent.com/openwickhq/OpenWick/main/docs/screenshots/journal.png",
+        "https://raw.githubusercontent.com/openwickhq/OpenWick/main/docs/screenshots/demo.gif",
+        "https://raw.githubusercontent.com/openwickhq/OpenWick/main/docs/screenshots/heatmap.png"
+      ],
+      "short_description" : "Charting app for stocks, indices, crypto and forex in six markets, with 92 indicators, a screener, alerts and a trade journal; runs locally with no account.",
+      "title" : "OpenWick"
     },
     {
       "categories" : [
@@ -19154,6 +19359,25 @@
     },
     {
       "categories" : [
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://stenografista.com/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://stenografista.com",
+      "repo_url" : "https://github.com/pantafive/stenografista",
+      "screenshots" : [
+        "https://stenografista.com/shot-transcript-light.png",
+        "https://stenografista.com/shot-summary-light.png",
+        "https://stenografista.com/shot-speakers-light.png"
+      ],
+      "short_description" : "Records calls from any app and turns them into searchable transcripts with speaker labels and summaries, processed on-device, with a local MCP server for AI agents.",
+      "title" : "Stenografista"
+    },
+    {
+      "categories" : [
         "notes"
       ],
       "icon_url" : "",
@@ -21182,22 +21406,6 @@
     },
     {
       "categories" : [
-        "productivity"
-      ],
-      "icon_url" : "",
-      "languages" : [
-        "typescript"
-      ],
-      "official_site" : "https://ueli.app/",
-      "repo_url" : "https://github.com/oliverschwendener/ueli",
-      "screenshots" : [
-
-      ],
-      "short_description" : "A keystroke launcher for macOS (and Windows) like Spotlight or Alfred.",
-      "title" : "Ueli"
-    },
-    {
-      "categories" : [
         "menubar",
         "productivity"
       ],
@@ -22900,6 +23108,23 @@
     },
     {
       "categories" : [
+        "productivity",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/depthsky2016/zapthen/main/assets/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://zapthen.com",
+      "repo_url" : "https://github.com/depthsky2016/zapthen",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/depthsky2016/zapthen/main/assets/panel-home-en-light.webp"
+      ],
+      "short_description" : "Menu bar app with a selection action bar, searchable clipboard history, a hold-right-click launcher and menu bar icon hiding.",
+      "title" : "Zapthen"
+    },
+    {
+      "categories" : [
         "ide",
         "editors"
       ],
@@ -22914,6 +23139,25 @@
       ],
       "short_description" : "Zed is an open source, high-performance, and multiplayer code editor",
       "title" : "Zed"
+    },
+    {
+      "categories" : [
+        "security",
+        "vpn--proxy"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/irbis-sh/zen-desktop/master/assets/appicon.png",
+      "languages" : [
+        "go",
+        "typescript"
+      ],
+      "official_site" : "https://irbis.sh/zen/",
+      "repo_url" : "https://github.com/irbis-sh/zen-desktop",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/irbis-sh/zen-desktop/master/assets/screenshots/main-light.png",
+        "https://raw.githubusercontent.com/irbis-sh/zen-desktop/master/assets/screenshots/regional-light.png"
+      ],
+      "short_description" : "System-wide ad-blocker and privacy guard that works in many apps, not just the browser.",
+      "title" : "Zen"
     },
     {
       "categories" : [
