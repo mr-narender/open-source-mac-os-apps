@@ -67,6 +67,23 @@
     },
     {
       "categories" : [
+        "system",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hugocomunica/activity-switchboard/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/hugocomunica/activity-switchboard",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hugocomunica/activity-switchboard/main/docs/screenshot-en.png"
+      ],
+      "short_description" : "Lightweight menu bar system monitor for Apple silicon with CPU, memory, temperature, app cleanup and manual fan control.",
+      "title" : "Activity Switchboard"
+    },
+    {
+      "categories" : [
         "productivity",
         "utilities"
       ],
@@ -1604,6 +1621,24 @@
     },
     {
       "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jzbz/azzurro/master/crates/azzurro-gui/desktop/blue.azzurro.Azzurro-256.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://azzurro.blue/",
+      "repo_url" : "https://github.com/jzbz/azzurro",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jzbz/azzurro/master/packaging/screenshots/01-now-playing.png",
+        "https://raw.githubusercontent.com/jzbz/azzurro/master/packaging/screenshots/02-home.png"
+      ],
+      "short_description" : "Open-source desktop controller for BluOS audio players (Bluesound, NAD, and PSB), written in Rust with Slint.",
+      "title" : "Azzurro"
+    },
+    {
+      "categories" : [
         "menubar",
         "system",
         "utilities"
@@ -1830,6 +1865,27 @@
       ],
       "short_description" : "Powerful XMPP client with support for file transfer, VoIP and end-to-end encryption.",
       "title" : "Beagle IM"
+    },
+    {
+      "categories" : [
+        "menubar",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/eyadsibai/beam-tv/main/macos/AppIcon.png",
+      "languages" : [
+        "swift",
+        "python",
+        "shell"
+      ],
+      "official_site" : "https://github.com/eyadsibai/beam-tv",
+      "repo_url" : "https://github.com/eyadsibai/beam-tv",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/eyadsibai/beam-tv/main/assets/mac-panel.png",
+        "https://raw.githubusercontent.com/eyadsibai/beam-tv/main/assets/mac-remote.png",
+        "https://raw.githubusercontent.com/eyadsibai/beam-tv/main/assets/mac-cast.png"
+      ],
+      "short_description" : "Menu-bar remote for LG, Samsung and Android/Google TVs: power, volume, a D-pad and touchpad, YouTube, and casting your own videos with subtitles.",
+      "title" : "Beam"
     },
     {
       "categories" : [
@@ -2561,6 +2617,27 @@
       ],
       "short_description" : "Link picker that asks which browser, Chrome profile or Zen space a link should open in.",
       "title" : "Browserdoor"
+    },
+    {
+      "categories" : [
+        "productivity",
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/browseros-ai/BrowserOS/main/packages/browseros/resources/browserclaw/icons/mac/Assets.xcassets/AppIcon.appiconset/appicon_1024.png",
+      "languages" : [
+        "rust",
+        "typescript",
+        "python"
+      ],
+      "official_site" : "https://BrowserOS.com",
+      "repo_url" : "https://github.com/browseros-ai/BrowserOS",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/browseros-ai/BrowserOS/main/docs/images/readme/neo-in-action.gif",
+        "https://raw.githubusercontent.com/browseros-ai/BrowserOS/main/docs/images/readme/how-it-works.png"
+      ],
+      "short_description" : "🌐 The browser built for your agents.",
+      "title" : "BrowserOS"
     },
     {
       "categories" : [
@@ -5611,6 +5688,24 @@
       ],
       "short_description" : "Desktop pet that mirrors your coding agent's state, with skins generated from a photo of your own pet.",
       "title" : "DSH Desk Pet"
+    },
+    {
+      "categories" : [
+        "utilities",
+        "menubar",
+        "games"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/samuelsluiter-cyber/DualSenseMac/master/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://github.com/samuelsluiter-cyber/DualSenseMac",
+      "repo_url" : "https://github.com/samuelsluiter-cyber/DualSenseMac",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/samuelsluiter-cyber/DualSenseMac/master/docs/app-screenshot.png"
+      ],
+      "short_description" : "Native macOS app for PS5 DualSense and DualShock 4 controllers with full Mac control, custom Adaptive Triggers, live Audio-to-Haptics over USB-C, and Wine/CrossOver support.",
+      "title" : "DualSenseMac"
     },
     {
       "categories" : [
@@ -11909,6 +12004,24 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/petterblaasmo/lun/main/plugins/lun/.claude-plugin/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "macos_version" : "14.0",
+      "official_site" : "https://lunbrowser.com",
+      "repo_url" : "https://github.com/petterblaasmo/lun",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/petterblaasmo/lun/main/docs/images/hero-light.png",
+        "https://raw.githubusercontent.com/petterblaasmo/lun/main/docs/images/split-light.png"
+      ],
+      "short_description" : "Small, quiet browser built on WebKit, with tabs down the side, spaces, Split View, Chrome extensions and Arc import.",
+      "title" : "Lun"
+    },
+    {
+      "categories" : [
         "utilities"
       ],
       "icon_url" : "https://raw.githubusercontent.com/alin23/lunar/master/Lunar/Assets.xcassets/AppIcon.appiconset/1024.png",
@@ -16518,6 +16631,24 @@
     },
     {
       "categories" : [
+        "video",
+        "audio"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jzbz/patina/master/packaging/icons/patina-256.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://patina.video/",
+      "repo_url" : "https://github.com/jzbz/patina",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jzbz/patina/master/docs/images/player.png",
+        "https://raw.githubusercontent.com/jzbz/patina/master/docs/images/jellyfin.png"
+      ],
+      "short_description" : "Media player powered by mpv with built-in Jellyfin and YouTube clients, written in Rust with Slint.",
+      "title" : "Patina"
+    },
+    {
+      "categories" : [
         "vpn--proxy",
         "development"
       ],
@@ -18947,6 +19078,23 @@
     },
     {
       "categories" : [
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/jzbz/rpgp/master/crates/rpgp-gui/desktop/app.rpgp.rPGP-256.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://rpgp.app/",
+      "repo_url" : "https://github.com/jzbz/rpgp",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/jzbz/rpgp/master/packaging/screenshots/01-main-window.png",
+        "https://raw.githubusercontent.com/jzbz/rpgp/master/packaging/screenshots/02-notepad.png"
+      ],
+      "short_description" : "OpenPGP certificate and key manager built with Rust, Sequoia PGP, and Slint, with smartcard support.",
+      "title" : "rPGP"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "",
@@ -19406,6 +19554,22 @@
     },
     {
       "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://searchbrowser.app/search/apple-touch-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://searchbrowser.app",
+      "repo_url" : "https://github.com/driceroland/Search",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/driceroland/Search/main/.github/screenshot.png"
+      ],
+      "short_description" : "Small, fast and quiet WebKit browser for macOS with tabs down the left, a built-in ad blocker and reading mode.",
+      "title" : "Search"
+    },
+    {
+      "categories" : [
         "images"
       ],
       "icon_url" : "",
@@ -19838,6 +20002,23 @@
       ],
       "short_description" : "Meeting notes app that records Zoom, Meet and Teams without a bot, transcribes on-device with whisper.cpp, identifies speakers, and writes timestamped notes with your own Claude or ChatGPT.",
       "title" : "Shiyin"
+    },
+    {
+      "categories" : [
+        "utilities",
+        "productivity"
+      ],
+      "icon_url" : "https://box.gatheon.com/icon/box.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://box.gatheon.com",
+      "repo_url" : "https://github.com/depthsky2016/shotbox",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/depthsky2016/shotbox/main/assets/menubar.png"
+      ],
+      "short_description" : "Menu bar screenshot tool that recognizes text on-device, so you can find any screenshot again by a word in it.",
+      "title" : "Shotbox"
     },
     {
       "categories" : [
@@ -22880,6 +23061,23 @@
     },
     {
       "categories" : [
+        "music"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/junaydirfan/trill",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/junaydirfan/trill/master/assets/readme/screen-library.svg",
+        "https://raw.githubusercontent.com/junaydirfan/trill/master/assets/readme/screen-foryou.svg"
+      ],
+      "short_description" : "A lean Spotify client for the terminal that plays through Spotify's own player, with synced lyrics, album art and suggestions worked out locally.",
+      "title" : "trill"
+    },
+    {
+      "categories" : [
         "productivity",
         "chat"
       ],
@@ -25207,6 +25405,24 @@
       ],
       "short_description" : "Command-line orchestrator for coding agents with isolated task worktrees, Kanban task state, and a typed merge queue.",
       "title" : "YYLO CLI"
+    },
+    {
+      "categories" : [
+        "utilities",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ProxedService/zapret2-mac/main/macos/icon/icon-1024.png",
+      "languages" : [
+        "swift",
+        "c"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/ProxedService/zapret2-mac",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Menu bar app that restores YouTube and Discord when an ISP filters them with DPI, using the zapret2 engine without a VPN.",
+      "title" : "Zapret2Mac"
     },
     {
       "categories" : [
