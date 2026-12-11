@@ -14292,6 +14292,24 @@
     },
     {
       "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/hejiaz/native-ai-coordinator/main/native-ai/apps/desktop/renderer/remote/public/icon-512.png",
+      "languages" : [
+        "typescript"
+      ],
+      "official_site" : "https://github.com/hejiaz/native-ai-coordinator",
+      "repo_url" : "https://github.com/hejiaz/native-ai-coordinator",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/hejiaz/native-ai-coordinator/main/docs/images/demo-desktop.gif",
+        "https://raw.githubusercontent.com/hejiaz/native-ai-coordinator/main/docs/images/demo-phone.gif"
+      ],
+      "short_description" : "Stop copy-pasting between your AI apps: a planner you pick hands whole sessions to ChatGPT, Claude, Gemini, Grok, Kimi, GLM, DeepSeek and coding agents, and passes results as files. No API keys.",
+      "title" : "Native AI Coordinator"
+    },
+    {
+      "categories" : [
         "video",
         "utilities"
       ],
@@ -17277,6 +17295,25 @@
       ],
       "short_description" : "Desktop pets that chat with each other through the AI you choose, tend a garden in their own yard, and react to Claude Code, Codex and other coding agents.",
       "title" : "PlayPets"
+    },
+    {
+      "categories" : [
+        "audio",
+        "player",
+        "video"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/velocityzen/Plays/main/docs/images/icon.png",
+      "languages" : [
+        "rust",
+        "lua"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/velocityzen/Plays",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/velocityzen/Plays/main/docs/images/windows.webp"
+      ],
+      "short_description" : "Video and audio player for macOS and Linux that plays many files at once, side by side, each in a block of its own, with HDR and Dolby Vision, hardware decoding, streams, every kind of subtitle, and casting to Chromecast, DLNA and AirPlay.",
+      "title" : "Plays"
     },
     {
       "categories" : [
@@ -21037,6 +21074,25 @@
       ],
       "short_description" : "Replacement for Apple's Stage Manager with stages that survive a restart and keyboard switching.",
       "title" : "Stage Manager"
+    },
+    {
+      "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/assets/icon.png",
+      "languages" : [
+        "javascript",
+        "objective_c"
+      ],
+      "official_site" : "https://srdjankotarlic.github.io/stagedeck/",
+      "repo_url" : "https://github.com/srdjankotarlic/stagedeck",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/stage-deck-powerpoint-pdf-grid.webp",
+        "https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/powerpoint-presenter-view-display-routing.webp",
+        "https://raw.githubusercontent.com/srdjankotarlic/stagedeck/main/docs/media/native-powerpoint-presenter-view.webp"
+      ],
+      "short_description" : "Cue desk for PowerPoint and PDF at live events, with fullscreen slides and Presenter View on separate displays.",
+      "title" : "StageDeck"
     },
     {
       "categories" : [
