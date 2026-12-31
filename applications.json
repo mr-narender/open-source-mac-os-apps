@@ -5827,6 +5827,29 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kuaifan/dootask/pro/public/images/logo-app.png",
+      "languages" : [
+        "php",
+        "typescript",
+        "vue",
+        "javascript"
+      ],
+      "official_site" : "https://www.dootask.com",
+      "repo_url" : "https://github.com/kuaifan/dootask",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/hero-en.png",
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/hero-cn-dark.png",
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/2.png",
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/4.png",
+        "https://raw.githubusercontent.com/kuaifan/dootask/pro/resources/screenshots/3.png"
+      ],
+      "short_description" : "Open-source self-hosted team workspace with tasks, chat, docs, mind maps, and AI employees.",
+      "title" : "DooTask"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
@@ -9478,6 +9501,25 @@
     },
     {
       "categories" : [
+        "mail",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/daedlock/hyperbox/main/crates/desktop/data/icons/hicolor/256x256/apps/email.hyperbox.Hyperbox.png",
+      "languages" : [
+        "rust",
+        "qml"
+      ],
+      "official_site" : "https://hyperbox.email",
+      "repo_url" : "https://github.com/daedlock/hyperbox",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-inbox.png",
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-calendar.png"
+      ],
+      "short_description" : "Email and calendar client with a Rust core and a Qt/QML interface, offline search and HTML mail drawn without a web view.",
+      "title" : "Hyperbox"
+    },
+    {
+      "categories" : [
         "keyboard",
         "utilities"
       ],
@@ -11324,7 +11366,7 @@
         "https://kurocat.cc/assets/og-cover.png",
         "https://kurocat.cc/assets/preview_siamese.jpg"
       ],
-      "short_description" : "Native Swift menu bar desktop cat pet and Bongo Cat alternative with 2.5D spherical head tracking, graphics tablet stylus mode, OBS transparent/green-screen capture, and online skin workshop.",
+      "short_description" : "Lightweight native 2.5D desktop typing cat pet and transparent OBS streamer overlay with 135+ customizable skins, graphics tablet stylus mode, and plugins.",
       "title" : "KuroCat"
     },
     {
@@ -12283,6 +12325,23 @@
     },
     {
       "categories" : [
+        "ai",
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/Generated-Computers/Locals/main/docs/assets/emblem.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://generatedcomputers.com",
+      "repo_url" : "https://github.com/Generated-Computers/Locals",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Local AI server that runs many coding agents at once on Apple Silicon, with tool calls that always parse and one-command setup for OpenCode, Claude Code, Cline and Aider.",
+      "title" : "Locals"
+    },
+    {
+      "categories" : [
         "audio",
         "video",
         "productivity"
@@ -12817,6 +12876,26 @@
       ],
       "short_description" : "Small, quiet browser built on WebKit, with tabs down the side, spaces, Split View, Chrome extensions and Arc import.",
       "title" : "Lun"
+    },
+    {
+      "categories" : [
+        "ai",
+        "audio",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/VUILabsAI/Luna-Translator/main/ios/LunaCommunity/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "languages" : [
+        "swift",
+        "go",
+        "typescript"
+      ],
+      "official_site" : "https://simultrans.vuilabs.ai/welcome/en/",
+      "repo_url" : "https://github.com/VUILabsAI/Luna-Translator",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/VUILabsAI/Luna-Translator/main/docs/assets/community-web-demo.jpg"
+      ],
+      "short_description" : "Open-source real-time speech-to-speech simultaneous interpreting app stack with native macOS ScreenCaptureKit system audio capture (no virtual audio cables), floating bilingual captions, optional voice-preserving translated speech, SRT/WebVTT export, and OBS overlay.",
+      "title" : "Luna Translator"
     },
     {
       "categories" : [
@@ -14483,6 +14562,23 @@
       ],
       "short_description" : "Lightweight macOS desktop system monitor with live CPU, memory, disk, network, battery, and process metrics, managed from the menu bar.",
       "title" : "Mole Widget"
+    },
+    {
+      "categories" : [
+        "browser"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/logo.png",
+      "languages" : [
+        "python",
+        "javascript"
+      ],
+      "official_site" : "https://github.com/yushui2022/Moltskin-Browser",
+      "repo_url" : "https://github.com/yushui2022/Moltskin-Browser",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/screenshots/side-agent.png"
+      ],
+      "short_description" : "Chromium browser with separate local profiles for testing web apps across multiple signed-in accounts.",
+      "title" : "Moltskin Browser"
     },
     {
       "categories" : [
@@ -16688,6 +16784,24 @@
       ],
       "short_description" : "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
       "title" : "OpenBot"
+    },
+    {
+      "categories" : [
+        "ai",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/CopilotKit/OpenBot/main/app/src/assets/openbot-logo.png",
+      "languages" : [
+        "typescript",
+        "rust"
+      ],
+      "official_site" : "https://open.bot",
+      "repo_url" : "https://github.com/CopilotKit/OpenBot",
+      "screenshots" : [
+        "https://open.bot/opengraph-image.png"
+      ],
+      "short_description" : "Workspace for AI coworkers that each get their own computer and browser, with your choice of models, agents and MCP tools.",
+      "title" : "OpenBot by CopilotKit"
     },
     {
       "categories" : [
@@ -19684,6 +19798,25 @@
     },
     {
       "categories" : [
+        "menubar",
+        "vpn--proxy",
+        "security"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/rayfish/rayfish/master/macos/Rayfish/Assets.xcassets/AppIcon.appiconset/icon-256.png",
+      "languages" : [
+        "swift",
+        "rust"
+      ],
+      "official_site" : "https://rayfish.xyz",
+      "repo_url" : "https://github.com/rayfish/rayfish",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Peer-to-peer mesh VPN over iroh that connects Macs, servers, and phones without an account or control server.",
+      "title" : "Rayfish"
+    },
+    {
+      "categories" : [
         "development/other-development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/morluto/rea/main/assets/rea-plugin.png",
@@ -21934,6 +22067,25 @@
     },
     {
       "categories" : [
+        "editors",
+        "notes"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/zhitongblog/solomd/main/app/src-tauri/icons/icon.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://solomd.app",
+      "repo_url" : "https://github.com/zhitongblog/solomd",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/zhitongblog/solomd/main/web/public/v5/en/mac-light.webp",
+        "https://raw.githubusercontent.com/zhitongblog/solomd/main/web/public/v5/en/mac-dark.webp"
+      ],
+      "short_description" : "Local-first Markdown editor and personal knowledge workspace built with Tauri 2 + Rust, with lossless whole-note mindmap view, built-in Excalidraw/tldraw whiteboards, free E2EE multi-device sync, Pandoc-free export, and a 16-tool MCP server.",
+      "title" : "SoloMD"
+    },
+    {
+      "categories" : [
         "productivity",
         "notes"
       ],
@@ -23360,6 +23512,27 @@
       ],
       "short_description" : "Turn your iPad or Android tablet into a customizable touch control panel for your Mac.",
       "title" : "Tapflow"
+    },
+    {
+      "categories" : [
+        "utilities",
+        "system",
+        "menubar"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/olalie/tapmap/main/src/tapmap/assets/icons/tapmap-256.png",
+      "languages" : [
+        "python"
+      ],
+      "official_site" : "https://tip.no/tapmap/",
+      "repo_url" : "https://github.com/olalie/tapmap",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/olalie/tapmap/main/docs/images/menu_and_insights.png",
+        "https://raw.githubusercontent.com/olalie/tapmap/main/docs/images/application_info.png",
+        "https://raw.githubusercontent.com/olalie/tapmap/main/docs/images/daily_activity_report.png",
+        "https://raw.githubusercontent.com/olalie/tapmap/main/docs/images/open-ports.png"
+      ],
+      "short_description" : "Visualize your computer's internet connections on an interactive world map, with activity history and notifications for significant new connections.",
+      "title" : "TapMap"
     },
     {
       "categories" : [
@@ -25377,6 +25550,24 @@
     },
     {
       "categories" : [
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/ParthJadhav/Verve/master/src-tauri/icons/128x128.png",
+      "languages" : [
+        "rust",
+        "typescript"
+      ],
+      "official_site" : "https://www.parthjadhav.com/products/verve",
+      "repo_url" : "https://github.com/ParthJadhav/Verve",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/ParthJadhav/Verve/master/docs/preview.gif",
+        "https://raw.githubusercontent.com/ParthJadhav/Verve/master/docs/preferences.png"
+      ],
+      "short_description" : "Find and open apps, files and folders or calculate expressions from the keyboard.",
+      "title" : "Verve"
+    },
+    {
+      "categories" : [
         "development"
       ],
       "icon_url" : "https://raw.githubusercontent.com/haplollc/Vesalius/main/Vesalius/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
@@ -26210,6 +26401,29 @@
       ],
       "short_description" : "Free dictation that doesn't slow your Mac down: it runs on the Neural Engine, keeps your voice off the cloud, and types what you say wherever you're typing. No webview.",
       "title" : "Wavo"
+    },
+    {
+      "app_store_url" : "https://apps.apple.com/us/app/wblock-ad-blocker-for-safari/id6746388723",
+      "categories" : [
+        "browser",
+        "security"
+      ],
+      "icon_url" : "https://skula.me/projects/wblock/icon.png",
+      "languages" : [
+        "swift",
+        "rust",
+        "javascript"
+      ],
+      "macos_version" : "12.3",
+      "official_site" : "https://skula.me/project/wblock/",
+      "repo_url" : "https://github.com/0xCUB3/wBlock",
+      "screenshots" : [
+        "https://skula.me/projects/wblock/screenshot-1.png",
+        "https://skula.me/projects/wblock/settings.png",
+        "https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/userscripts_macos_dark.png"
+      ],
+      "short_description" : "Free, open-source Safari ad blocker with a custom Rust filter engine, up to 750,000 rules, userscripts, UserCSS, and zero telemetry.",
+      "title" : "wBlock"
     },
     {
       "categories" : [
